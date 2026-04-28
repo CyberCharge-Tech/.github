@@ -53,7 +53,6 @@ Enjoy smart #DePIN charging energy services powered by AI and consumer networks.
 ## 🎮 dApp Features
 
 ```
-⚡ Staking        — TON & Jetton staking with on-chain contract interaction
 🎰 Lottery        — Mystery draw & Win Big Prize campaigns
 ✅ Tasks          — Social, quiz, daily, and staking task flows
 👥 Referrals      — Invite & progress tracking
